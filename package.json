@@ -6,11 +6,11 @@
   "license": "AGPL-3.0",
   "scripts": {
     "dev": "remotion studio",
-    "render": "remotion render StarlightProgress out/starlight-progress.mp4",
-    "still": "remotion still StarlightProgress out/still.png",
+    "render": "remotion render StarlightStrip out/starlight-strip.mp4",
+    "still": "remotion still StarlightStrip out/still.png",
     "typecheck": "tsc --noEmit",
-    "render:master": "remotion render StarlightProgress out/master.mp4 --crf=14",
-    "encode": "ffmpeg -y -i out/master.mp4 -vf 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p' -c:v libx264 -preset slow -b:v 8M -maxrate 12M -bufsize 16M -profile:v high -level 4.2 -movflags +faststart -an out/starlight-progress.mp4"
+    "render:master": "remotion render StarlightStrip out/master.mp4 --crf=14",
+    "encode": "ffmpeg -y -i out/master.mp4 -vf 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p' -c:v libx264 -preset slow -b:v 8M -maxrate 12M -bufsize 16M -profile:v high -level 4.2 -movflags +faststart -an out/starlight-strip.mp4"
   },
   "dependencies": {
     "@remotion/cli": "4.0.547",
