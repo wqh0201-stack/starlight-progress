@@ -1,0 +1,26 @@
+{
+  "name": "starlight-progress",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Starlight progress bar — a standalone Remotion motion study extracted from Hana Player",
+  "license": "AGPL-3.0",
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render StarlightProgress out/starlight-progress.mp4",
+    "still": "remotion still StarlightProgress out/still.png",
+    "typecheck": "tsc --noEmit",
+    "render:master": "remotion render StarlightProgress out/master.mp4 --crf=14",
+    "encode": "ffmpeg -y -i out/master.mp4 -vf 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p' -c:v libx264 -preset slow -b:v 8M -maxrate 12M -bufsize 16M -profile:v high -level 4.2 -movflags +faststart -an out/starlight-progress.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.547",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.547"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "typescript": "5.7.2"
+  }
+}
