@@ -7,9 +7,9 @@ Hana Player 里两条连在一起的动效，被拆成一个独立的 Remotion �
 
 仓库里既有可复用的 React 组件，也有一条 18 秒的横条演示片；渲染、调色、改速度都不需要回头动播放器。
 
-演示片：[Motion Face · 星光进度条（15 s thin-bar 版）](https://motionface.cc/?recording=1b0c4d12-1b06-42ca-883a-e75f475a9436)
+演示片：[Motion Face · 星光进度条（18 s 横条 + 歌词消散）](https://motionface.cc/?recording=2295128d-7459-4e08-a5c8-a5c5efa5f043)
 
-> Motion Face 的一个发布任务只对应一个视频，同任务不能换片。18 s 横条 + 歌词消散版是最新剪辑（`out/starlight-strip.mp4`），要上广场需要新的发布任务凭证。
+> 15 s 的 thin-bar 版保留在旧记录里：https://motionface.cc/?recording=1b0c4d12-1b06-42ca-883a-e75f475a9436
 
 ## 它是什么
 
