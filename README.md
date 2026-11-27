@@ -68,7 +68,7 @@ import {DEMO_FIELD} from './lib/palette';
 
 - 1920 × 1080，30 fps，15 s，H.264 / yuv420p / bt709。
 - 分镜：卡片入场 → 进度条点亮 → 播放 → 推入微距（36 颗星 / 十字 / 六区取色）→ 拖动回弹 → 片尾标题。
-- 成片约 10 MB（8 Mbps），低于 20 MB 的发布线。
+- 成片约 11 MB（6.2 Mbps），低于 20 MB 的发布线。
 
 ```bash
 npm install
